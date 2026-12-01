@@ -3089,7 +3089,7 @@ class RobotAgentNode(Node):
                 if not success:
                     return False
 
-            # 일반 PnP가 끝나면 두 Agent 모두 같은 기본 자세로 복귀합니다.
+            # 일반 PnP가 끝나면 실행 Agent가 자신의 홈 관절 자세로 복귀합니다.
             # 복귀가 성공해야 Guidebook Task를 SUCCEEDED로 처리합니다.
             self.get_logger().info(
                 f"🏠 [{task['task_id']}] 작업 완료 후 기본 자세로 복귀"
